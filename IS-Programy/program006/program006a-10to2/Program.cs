@@ -141,6 +141,22 @@ string text = "";
         Console.WriteLine();
     }
     Console.ResetColor();
+
+    int pomocna = maximum;
+string binarni = "";
+    while (pomocna > 0)
+    {
+        binarni+=pomocna%2;
+        pomocna=pomocna/2;
+        
+    }
+    string binarniZaloha = "";
+    for(int j = binarni.Length-1; j >= 0; j--)
+        {
+            binarniZaloha+=binarni[j];
+        }
+    Console.WriteLine("*****************");
+    Console.WriteLine(binarniZaloha);
     Console.Write("Pro opakování programu stiskněte klávesu A následně enterem potvrďte: ");
     again = Console.ReadLine() ?? "";
     }
@@ -148,4 +164,7 @@ string text = "";
     {
         Console.WriteLine("bohuzel pyramidu nedostanes chlape max je moc maly");
     }
+
+
+    
 }
